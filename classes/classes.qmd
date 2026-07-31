@@ -7,6 +7,24 @@ format:
 sidebar: false
 ---
 
+## Spring 2027
+
+### UP 316: Urban Informatics II
+
+### UP 591: Capstone Seminar
+
+Course Website
+
+**All MUP 2 students should register for 0 credit hours.**
+
+The MUP Capstone Seminar is designed to structure and support the early stages of the 2-semester capstone sequence. Over the course of the seminar, students will structure their capstone project or thesis, develop a work plan, and develop a timeline and accountability strategy. By the end of the first semester workshop, students will complete project background work and develop a clear strategy for project completion and dissemination in the second semester. All MUP 2 students take 0 credit hours of workshop in the spring.
+
+### UP 592: Doctoral Seminar
+
+Year 1 and 2 Ph.D. students should register for 0 credit hours.
+
+The Doctoral Urban Planning seminar is a platform for intellectual development for PhD students in the Department of Urban & Regional Planning and a medium for building a community of scholars. The seminars facilitate the exchange of ideas and perspectives among urban planning Ph.D. students and faculty. The seminar is intended to benefit doctoral students across all stages in their research and doctoral studies, and provides a shared space for students to present their research and to solicit critical, yet constructive, peer reviews and advice.
+
 ## Fall 2026
 
 ### UP 101: Introduction to City Planning
@@ -184,13 +202,13 @@ By the end of the course we will develop:
 
 Here are some example policy briefs and issues which will guide our learning this semester:
 
--   Issue Brief: [The Status of Artists and Creative Workers](https://artsimpact.faa.illinois.edu/research/issue-brief-the-status-of-artists-and-creative-workers/)
+- Issue Brief: [The Status of Artists and Creative Workers](https://artsimpact.faa.illinois.edu/research/issue-brief-the-status-of-artists-and-creative-workers/)
 
--   Issue Brief: [The Artist Labor Force: a statistical look at Illinois in context of the U.S.](https://artsimpact.faa.illinois.edu/research/issue-brief-the-artist-labor-force-a-statistical-look-at-illinois-in-context-of-the-u-s/)
+- Issue Brief: [The Artist Labor Force: a statistical look at Illinois in context of the U.S.](https://artsimpact.faa.illinois.edu/research/issue-brief-the-artist-labor-force-a-statistical-look-at-illinois-in-context-of-the-u-s/)
 
--   Issue Brief: [Housing Affordability for Illinois Artists and Creative Workers (2019--2021)](https://artsimpact.faa.illinois.edu/research/arts-impact-initiative-releases-new-issue-brief-on-chicagos-artist-labor-force-copy/)
+- Issue Brief: [Housing Affordability for Illinois Artists and Creative Workers (2019--2021)](https://artsimpact.faa.illinois.edu/research/arts-impact-initiative-releases-new-issue-brief-on-chicagos-artist-labor-force-copy/)
 
--   [Peoria's Cultural Assets: Mapping Resources, People, and Meaning](https://artsimpact.faa.illinois.edu/research/peorias-cultural-assets-mapping-resources-people-and-meaning/) / [Peoria's Cultural Assets Storymap](https://storymaps.arcgis.com/stories/82cb29024ce3465290995b8f6b3ca313)
+- [Peoria's Cultural Assets: Mapping Resources, People, and Meaning](https://artsimpact.faa.illinois.edu/research/peorias-cultural-assets-mapping-resources-people-and-meaning/) / [Peoria's Cultural Assets Storymap](https://storymaps.arcgis.com/stories/82cb29024ce3465290995b8f6b3ca313)
 
 ### UP 592: Doctoral Urban Planning Seminar
 
