@@ -3,6 +3,7 @@ title: "Unlocking the DNA of Healthy Housing and Equitable Neighborhoods"
 description: "University of Oklahoma"
 date: 10-1-2022
 image: ou.png
+image-alt: "Thumbnail image for: Unlocking the DNA of Healthy Housing and Equitable Neighborhoods"
 categories: [Talks]
 draft: false
 sidebar: false

@@ -3,6 +3,7 @@ title: "Opportunity Zones and Race"
 description: "American Tax Policy Institute Race and Tax PolicySymposium"
 date: 02-24-2023
 image: oz.png
+image-alt: "Thumbnail image for: Opportunity Zones and Race"
 categories: [Talks]
 draft: false
 sidebar: false

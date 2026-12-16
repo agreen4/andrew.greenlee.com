@@ -3,6 +3,7 @@ title: "Housing instability undermines public health response to COVID-19 pandem
 description: "Illinois News Bureau"
 date: 6-11-2020
 image: 173760.jpg
+image-alt: "Thumbnail image for: Housing instability undermines public health response to COVID-19 pandemic"
 categories: [Media]
 draft: false
 sidebar: false

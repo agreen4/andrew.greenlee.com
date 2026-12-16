@@ -3,6 +3,7 @@ title: "Addressing Homelessness Without Punitive Measures"
 description: "An IGPA Q and A with Andrew Greenlee"
 date: 12-19-2024
 image: igpa.png
+image-alt: "Thumbnail image for: Addressing Homelessness Without Punitive Measures"
 categories: [Media]
 draft: false
 sidebar: false

@@ -3,6 +3,7 @@ title: "Affordable housing crisis has 'waitlist shoppers' across US vying for fe
 description: "AZ Central"
 date: 3-08-2023
 image: waitlist.png
+image-alt: "Thumbnail image for: Affordable housing crisis has 'waitlist shoppers' across US vying for few Arizona vouchers"
 categories: [Media]
 draft: false
 sidebar: false

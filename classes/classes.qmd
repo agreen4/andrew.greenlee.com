@@ -13,7 +13,7 @@ sidebar: false
 
 ### UP 591: Capstone Seminar
 
-Course Website
+[Course Website](https://up5912627.netlify.app)
 
 **All MUP 2 students should register for 0 credit hours.**
 
@@ -37,7 +37,7 @@ In his book *The Culture of Cities*, Lewis Mumford describes the city as both a 
 
 [Course Catalog Entry](https://courses.illinois.edu/schedule/2026/fall/UP/591)
 
-Course Website
+[Course Website](https://up5912627.netlify.app)
 
 **All MUP 2 students should register for 0 credit hours.**
 

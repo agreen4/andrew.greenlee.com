@@ -3,6 +3,7 @@ title: "Springfield Gets a City Planner"
 description: "Illinois Times"
 date: 12-12-2024
 image: prichard.png
+image-alt: "Thumbnail image for: Springfield Gets a City Planner"
 categories: [Media]
 draft: false
 sidebar: false

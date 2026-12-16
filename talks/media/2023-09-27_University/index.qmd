@@ -3,6 +3,7 @@ title: "Unpacking the complex racial history of University Avenue"
 description: "Daily Illini"
 date: 9-27-2023
 image: University.png
+image-alt: "Thumbnail image for: Unpacking the complex racial history of University Avenue"
 categories: [Media]
 draft: false
 sidebar: false

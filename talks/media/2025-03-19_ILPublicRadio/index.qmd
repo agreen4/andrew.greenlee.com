@@ -2,6 +2,7 @@
 title: "Housing experts worry about federal plans to cut homelessness programs"
 date: 03-19-2025
 image: nlihc.png
+image-alt: "Thumbnail image for: Housing experts worry about federal plans to cut homelessness programs"
 categories: [Media]
 draft: false
 sidebar: false

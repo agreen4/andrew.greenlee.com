@@ -3,6 +3,7 @@ title: "Cultural Asset Mapping in Central Illinois"
 description: "Sound Methods for a New World Symposium"
 date: 09-15-2022
 image: mapping.png
+image-alt: "Thumbnail image for: Cultural Asset Mapping in Central Illinois"
 categories: [Talks]
 draft: false
 sidebar: false

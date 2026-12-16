@@ -3,6 +3,7 @@ title: "Daley’s CHA Plan Jolted Region"
 description: "Chicago’s public housing divide, a Watchdogs / BGA special report"
 date: 6-25-2016
 image: bga.png
+image-alt: "Thumbnail image for: Daley’s CHA Plan Jolted Region"
 categories: [Media]
 draft: false
 sidebar: false

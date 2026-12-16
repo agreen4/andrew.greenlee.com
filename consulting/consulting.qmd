@@ -9,7 +9,7 @@ sidebar: false
 
 ::: grid
 ::: g-col-6
-![](chicago.png)
+![](chicago.png){fig-alt="Two maps of Chicago-area census tracts colored by neighborhood type in 1970 and 2010: stable working class, inner-ring suburban, white collar, affluent suburban, blue collar, struggling, and newer suburban."}
 :::
 
 ::: g-col-6

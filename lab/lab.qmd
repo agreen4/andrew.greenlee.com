@@ -100,7 +100,7 @@ Emma Walters is a Project Manager in the Illinois Housing Lab and PhD candidate 
 :::
 
 ::: g-col-4
-![](basnet.jpg)
+![](basnet.jpg){fig-alt="Picture of Vinisha Basnet"}
 :::
 
 ::: g-col-8

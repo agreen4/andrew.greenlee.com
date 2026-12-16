@@ -3,6 +3,7 @@ title: "Emerging Perspectives from Research"
 description: "Rutgers Equity Alliance for Community Health Housing Conference"
 date: 10-18-2024
 image: reach.jpg
+image-alt: "Thumbnail image for: Emerging Perspectives from Research"
 categories: [Talks]
 draft: false
 sidebar: false
