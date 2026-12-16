@@ -2,7 +2,7 @@
 title: "Historical context for housing crisis"
 description: "WJBC"
 date: 4-19-2021
-image: crisis.png
+image: crisis.jpg
 image-alt: "Thumbnail image for: Historical context for housing crisis"
 categories: [Media]
 draft: false
