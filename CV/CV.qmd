@@ -255,7 +255,7 @@ Bachelor of Arts in English and Sociology, Grinnell College
 
 34. Jackson, April, Ivis Garcia Zanbrana, Andrew J. Greenlee, Aujean Lee, and Benjamin Chrisinger. 2018. All Talk, No Walk: Student Perceptions on Integration of Diversity and Practice in Planning Programs. *Planning Practice & Research*, 33(5): 574-595. [{{< fa solid arrow-up-right-from-square >}}](https://www.tandfonline.com/doi/abs/10.1080/02697459.2018.1548207?journalCode=cppr20)
 
-35. Cutts, Bethany B., Andrew J. Greenlee, Natalie K. Prochaska, Carolina V. Chantrill, Annie B. Contractor, Juliana M. Wilhoit, Nancy J. Smebak, Kaitlyn Hornik. 2018. Is a Clean River Fun for All? Recognizing Social Vulnerability in Watershed Planning. *PLoS ONE*, 13(5). [{{< fa solid arrow-up-right-from-square >}}](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196416)
+35. Cutts, Bethany B., Andrew J. Greenlee, Natalie K. Prochaska, Carolina V. Chantrill, Annie B. Contractor, Juliana M. Wilhoit, Nancy Abts, Kaitlyn Hornik. 2018. Is a Clean River Fun for All? Recognizing Social Vulnerability in Watershed Planning. *PLoS ONE*, 13(5). [{{< fa solid arrow-up-right-from-square >}}](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196416)
 
 36. Contractor, Annie, and Andrew J. Greenlee. 2018. Up-'Routing' Communities: Subaltern Voices Challenge Sustainable Urban Renewal in Fortaleza, Brazil. *Housing Theory and Society*. 35(1): 57-93. [{{< fa solid arrow-up-right-from-square >}}](https://www.tandfonline.com/doi/abs/10.1080/14036096.2017.1284155)
 
@@ -287,11 +287,11 @@ Bachelor of Arts in English and Sociology, Grinnell College
 
 2.  Greenlee, A. 2023. "Follow The Money (Deeper) - A Clinical Diagnosis of Opportunity Hoarding," Housing Policy Debate, 33(4): 806-811. [{{< fa solid arrow-up-right-from-square >}}](https://www.tandfonline.com/doi/abs/10.1080/10511482.2023.2173984)
 
-3.  Greenlee, A. 2021. "Toward a Transformative Planning Infrastructure" Journal of the American Planning Association, 87(3): 436-437. [{{< fa solid arrow-up-right-from-square >}}](https://www.tandfonline.com/doi/abs/10.1080/01944363.2021.1906607)
+3.  Lee, C. A., Chrisinger, B., Greenlee, A. J., Garcia Zambrana, I., & Jackson, A. 2023. "Beyond Recruitment: Comparing Experiences of Climate and Diversity between International Students and Domestic Students of Color in US Urban Planning Programs." Journal of Planning Education and Research, 43(3): 455-461. [{{< fa solid arrow-up-right-from-square >}}](https://journals.sagepub.com/doi/10.1177/0739456X20902241)
 
-4.  Layser, M.D., Greenlee, A.J., De Barbieri, E.W., Kaye, T.A., Saito, B.G. 2021. "Policy Spotlight: Mitigating Housing Instability During a Pandemic." Institute of Government & Public Affairs. [{{< fa solid arrow-up-right-from-square >}}](https://igpa.uillinois.edu/wp-content/uploads/2022/03/PolicySpotlight_HousingInstability.pdf)
+4.  Greenlee, A. 2021. "Toward a Transformative Planning Infrastructure" Journal of the American Planning Association, 87(3): 436-437. [{{< fa solid arrow-up-right-from-square >}}](https://www.tandfonline.com/doi/abs/10.1080/01944363.2021.1906607)
 
-5.  Lee, C. A., Chrisinger, B., Greenlee, A. J., Garcia Zambrana, I., & Jackson, A. 2020. "Beyond Recruitment: Comparing Experiences of Climate and Diversity between International Students and Domestic Students of Color in US Urban Planning Programs." Journal of Planning Education and Research, 0739456X20902241. [{{< fa solid arrow-up-right-from-square >}}](https://journals.sagepub.com/doi/10.1177/0739456X20902241)
+5.  Layser, M.D., Greenlee, A.J., De Barbieri, E.W., Kaye, T.A., Saito, B.G. 2021. "Policy Spotlight: Mitigating Housing Instability During a Pandemic." Institute of Government & Public Affairs. [{{< fa solid arrow-up-right-from-square >}}](https://igpa.uillinois.edu/wp-content/uploads/2022/03/PolicySpotlight_HousingInstability.pdf)
 
 6.  Greenlee, Andrew J., Lee, Han Bum, and Paul McNamara. 2018. "Bringing HUD's Moving to Work Demonstration to Small Housing Authorities: Prospects and Barriers." Cityscape 20(3): 257-275. [{{< fa solid arrow-up-right-from-square >}}](https://www.jstor.org/stable/26524883)
 
